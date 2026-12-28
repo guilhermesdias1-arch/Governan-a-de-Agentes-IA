@@ -1,0 +1,8 @@
+{
+  "name": "Governança de Agentes IA",
+  "description": "Dossiê executivo e arquitetura de referência corporativa para orquestração, segurança, conformidade LGPD e ROI de agentes de inteligência artificial em larga escala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
